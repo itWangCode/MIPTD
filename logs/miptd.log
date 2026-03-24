@@ -1,0 +1,197 @@
+2026-03-24 17:44:25 | WARNING  | MIPTD                | [Stage 4] Chemprop not installed. Install via: pip install chemprop  Fallback scoring will be used.
+2026-03-24 17:44:28 | INFO     | MIPTD                | ============================================================
+2026-03-24 17:44:28 | INFO     | MIPTD                |   MIPTD v2  |  mode=disease  |  output=/Users/wangyang/Desktop/JMAI/code/outputs/disease_breast_cancer_20260324_174428
+2026-03-24 17:44:28 | INFO     | MIPTD                | ============================================================
+2026-03-24 17:44:28 | INFO     | MIPTD                | [Mode disease] 'breast cancer'
+2026-03-24 17:44:28 | INFO     | MIPTD                | [ModuleA] Disease pipeline: 'breast cancer'
+2026-03-24 17:44:29 | INFO     | MIPTD                | [A2-OT] breast cancer (MONDO_0007254): 90 targets
+2026-03-24 17:44:31 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_disease_targets_breast_cancer'
+2026-03-24 17:44:34 | INFO     | MIPTD                | [ModuleA] Core targets selected: 30 (PPI edges used: 2244)
+2026-03-24 17:44:40 | INFO     | MIPTD                | [A1-ChEMBL] BRCA1: 576 compounds
+2026-03-24 17:44:41 | INFO     | MIPTD                | [A1-ChEMBL] BRCA2: 576 compounds
+2026-03-24 17:44:41 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:44:41 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:44:42 | INFO     | MIPTD                | [A1-ChEMBL] ATM: 576 compounds
+2026-03-24 17:44:42 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:44:42 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:44:43 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:44:43 | INFO     | MIPTD                | [A1-ChEMBL] TP53: 576 compounds
+2026-03-24 17:44:43 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:44:44 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:44:44 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:44:45 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:44:45 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:44:46 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:44:47 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:44:48 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:44:49 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:44:50 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:44:51 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:44:57 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:44:58 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:44:58 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:45:00 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:45:13 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:45:14 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:45:15 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:45:16 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:45:46 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:45:47 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:45:47 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:45:48 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:46:50 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_BRCA1'
+2026-03-24 17:46:50 | INFO     | MIPTD                | [ModuleA] BRCA1: 576 unique compounds
+2026-03-24 17:46:51 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_BRCA2'
+2026-03-24 17:46:51 | INFO     | MIPTD                | [ModuleA] BRCA2: 576 unique compounds
+2026-03-24 17:46:51 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_ATM'
+2026-03-24 17:46:51 | INFO     | MIPTD                | [ModuleA] ATM: 576 unique compounds
+2026-03-24 17:46:53 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_TP53'
+2026-03-24 17:46:53 | INFO     | MIPTD                | [ModuleA] TP53: 576 unique compounds
+2026-03-24 17:46:54 | INFO     | MIPTD                | [A1-ChEMBL] AKT1: 576 compounds
+2026-03-24 17:46:55 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:46:56 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:46:56 | INFO     | MIPTD                | [A1-ChEMBL] PIK3CA: 576 compounds
+2026-03-24 17:46:57 | INFO     | MIPTD                | [A1-ChEMBL] PTEN: 576 compounds
+2026-03-24 17:46:57 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:46:57 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:46:58 | INFO     | MIPTD                | [A1-ChEMBL] ESR1: 576 compounds
+2026-03-24 17:46:58 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:46:58 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:46:58 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:46:58 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:46:59 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:47:00 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:47:01 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:47:02 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:47:02 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:47:05 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:47:05 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:47:06 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:47:11 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:47:13 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:47:13 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:47:14 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:47:27 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:47:29 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:47:30 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:47:31 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:47:59 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:48:02 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:48:02 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:48:03 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:49:03 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_AKT1'
+2026-03-24 17:49:03 | INFO     | MIPTD                | [ModuleA] AKT1: 576 unique compounds
+2026-03-24 17:49:06 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_PIK3CA'
+2026-03-24 17:49:06 | INFO     | MIPTD                | [ModuleA] PIK3CA: 576 unique compounds
+2026-03-24 17:49:06 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_PTEN'
+2026-03-24 17:49:06 | INFO     | MIPTD                | [ModuleA] PTEN: 576 unique compounds
+2026-03-24 17:49:07 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_ESR1'
+2026-03-24 17:49:07 | INFO     | MIPTD                | [ModuleA] ESR1: 576 unique compounds
+2026-03-24 17:49:08 | INFO     | MIPTD                | [A1-ChEMBL] KRAS: 576 compounds
+2026-03-24 17:49:09 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:49:10 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:49:10 | INFO     | MIPTD                | [A1-ChEMBL] ERBB2: 576 compounds
+2026-03-24 17:49:10 | INFO     | MIPTD                | [A1-ChEMBL] CHEK2: 576 compounds
+2026-03-24 17:49:11 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:49:11 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:49:12 | INFO     | MIPTD                | [A1-ChEMBL] EGFR: 576 compounds
+2026-03-24 17:49:12 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:49:12 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:49:12 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:49:12 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:49:13 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:49:14 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:49:14 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:49:16 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:49:16 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:49:18 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:49:19 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:49:20 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:49:25 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:49:27 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:49:27 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:49:28 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:49:41 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:49:43 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:49:43 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:49:45 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:50:13 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:50:15 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:50:16 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:50:17 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:51:17 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_KRAS'
+2026-03-24 17:51:17 | INFO     | MIPTD                | [ModuleA] KRAS: 576 unique compounds
+2026-03-24 17:51:20 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_ERBB2'
+2026-03-24 17:51:20 | INFO     | MIPTD                | [ModuleA] ERBB2: 576 unique compounds
+2026-03-24 17:51:20 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_CHEK2'
+2026-03-24 17:51:20 | INFO     | MIPTD                | [ModuleA] CHEK2: 576 unique compounds
+2026-03-24 17:51:21 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_EGFR'
+2026-03-24 17:51:21 | INFO     | MIPTD                | [ModuleA] EGFR: 576 unique compounds
+2026-03-24 17:51:23 | INFO     | MIPTD                | [A1-ChEMBL] PALB2: 576 compounds
+2026-03-24 17:51:24 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:51:24 | INFO     | MIPTD                | [A1-ChEMBL] CCND1: 576 compounds
+2026-03-24 17:51:25 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:51:25 | INFO     | MIPTD                | [A1-ChEMBL] RAD51C: 576 compounds
+2026-03-24 17:51:25 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:51:25 | INFO     | MIPTD                | [A1-ChEMBL] NF1: 576 compounds
+2026-03-24 17:51:26 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:51:26 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:51:26 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:51:26 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:51:27 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:51:27 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:51:28 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:51:29 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:51:30 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:51:31 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:51:33 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:51:33 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:51:34 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:51:40 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:51:41 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:51:42 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:51:43 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:51:56 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:51:57 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:51:58 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:51:59 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:52:29 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:52:30 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:52:30 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:52:31 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 6 in 64s
+2026-03-24 17:53:33 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_PALB2'
+2026-03-24 17:53:33 | INFO     | MIPTD                | [ModuleA] PALB2: 576 unique compounds
+2026-03-24 17:53:34 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_CCND1'
+2026-03-24 17:53:34 | INFO     | MIPTD                | [ModuleA] CCND1: 576 unique compounds
+2026-03-24 17:53:34 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_RAD51C'
+2026-03-24 17:53:34 | INFO     | MIPTD                | [ModuleA] RAD51C: 576 unique compounds
+2026-03-24 17:53:36 | DEBUG    | MIPTD                | [Checkpoint] Saved 'moduleA_target_NF1'
+2026-03-24 17:53:36 | INFO     | MIPTD                | [ModuleA] NF1: 576 unique compounds
+2026-03-24 17:53:37 | INFO     | MIPTD                | [A1-ChEMBL] CDK4: 576 compounds
+2026-03-24 17:53:38 | INFO     | MIPTD                | [A1-ChEMBL] MSH2: 576 compounds
+2026-03-24 17:53:38 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:53:38 | INFO     | MIPTD                | [A1-ChEMBL] CDH1: 576 compounds
+2026-03-24 17:53:39 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:53:39 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:53:39 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:53:40 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:53:40 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:53:40 | INFO     | MIPTD                | [A1-ChEMBL] MLH1: 576 compounds
+2026-03-24 17:53:41 | DEBUG    | MIPTD                | [HTTP 404] https://bindingdb.org/axis2/services/BDBService/getLigandsByGene
+2026-03-24 17:53:41 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:53:42 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:53:42 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 1 in 2s
+2026-03-24 17:53:43 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:53:45 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 2 in 4s
+2026-03-24 17:53:46 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:53:46 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:53:47 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:53:49 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 3 in 8s
+2026-03-24 17:53:54 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:53:55 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:53:55 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:53:57 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 4 in 16s
+2026-03-24 17:54:10 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:54:11 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:54:12 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s
+2026-03-24 17:54:14 | WARNING  | MIPTD                | [POST 400] https://api.platform.opentargets.org/api/v4/graphql – retry 5 in 32s

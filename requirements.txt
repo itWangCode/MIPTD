@@ -1,0 +1,31 @@
+# MIPTD – Python Dependencies
+# Install: pip install -r requirements.txt
+
+# ── Core HTTP & Parsing ──────────────────────────────────────────────────
+requests>=2.31.0
+urllib3>=2.0.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# ── Data Processing ──────────────────────────────────────────────────────
+pandas>=2.0.0
+numpy>=1.24.0
+
+# ── Deep Learning (Chemprop D-MPNN) ─────────────────────────────────────
+# Chemprop v2.x (PyTorch-based)
+chemprop>=2.0.0
+torch>=2.0.0
+
+# ── Visualisation ────────────────────────────────────────────────────────
+matplotlib>=3.7.0
+networkx>=3.1.0
+
+# ── Report Generation ────────────────────────────────────────────────────
+markdown>=3.4.0
+
+# ── Optional: JS-rendered pages ─────────────────────────────────────────
+# playwright>=1.40.0       # pip install playwright && playwright install chromium
+
+# ── Optional: Jupyter notebook support ──────────────────────────────────
+# jupyterlab>=4.0.0
+# ipykernel>=6.0.0
